@@ -69,3 +69,8 @@ Python 3.10 or newer. No third-party dependencies.
 python inventory.py
 ```
 Run from the project folder. `report.csv` is generated in that folder. If `servers.json` is missing, the script prints an error and exits with status 1.
+
+
+# Author
+
+[Andy Olisaemeka ==> emmeker@gmail.com]
